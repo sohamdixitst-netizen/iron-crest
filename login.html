@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Member access — IRON CREST</title>
+<meta name="description" content="Sign in to IRON CREST and continue where you left off.">
+<meta name="theme-color" content="#030505">
+<link rel="icon" type="image/webp" href="assets/iron-crest-mask.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+<div class="page">
+
+  <!-- LEFT: brand experience -->
+  <section class="brand" aria-labelledby="brand-title">
+    <div class="atmosphere" aria-hidden="true">
+      <span class="slab slab-l"></span><span class="slab slab-r"></span><span class="halo"></span>
+    </div>
+
+    <a class="logo" href="index.html" aria-label="IRON CREST home">
+      <span class="logo-mark" aria-hidden="true"><img src="assets/iron-crest-mask.webp" alt="" width="1100" height="1100"></span>
+      <span class="logo-text">IRON CREST</span>
+    </a>
+
+    <div class="emblem">
+      <img src="assets/iron-crest-mask.webp" alt="The IRON CREST emblem: a symmetrical angular silver mask edged with emerald light" width="1100" height="1100" fetchpriority="high">
+    </div>
+
+    <div class="brand-copy">
+      <h1 id="brand-title">Your journey continues.</h1>
+      <p class="intro">You made the decision to begin. Now return to the path you’ve chosen. Keep building. Keep becoming.</p>
+    </div>
+
+    <footer class="brand-foot">
+      <p class="foot-name">IRON CREST</p>
+      <p class="foot-tag">Don’t count the days, make the days count.</p>
+    </footer>
+  </section>
+
+  <!-- RIGHT: login form -->
+  <main class="panel" id="main">
+    <a class="back" href="index.html">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>
+      Back to home
+    </a>
+
+    <div class="form-wrap">
+      <header class="form-head">
+        <p class="label">Member access</p>
+        <h2>Welcome back.</h2>
+        <p class="sub">Your journey is yours to build. Sign in and continue where you left off.</p>
+      </header>
+
+      <form class="form" action="#" method="post" novalidate>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="Enter your email address" autocomplete="email" aria-describedby="email-msg" required>
+          <p class="msg" id="email-msg" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="input-wrap">
+            <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" aria-describedby="password-msg" required>
+            <button class="toggle" type="button" aria-label="Show password">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+          <p class="msg" id="password-msg" aria-live="polite"></p>
+        </div>
+
+        <div class="row">
+          <div class="check">
+            <input id="remember" name="remember" type="checkbox">
+            <label for="remember">Remember me</label>
+          </div>
+          <a class="forgot" href="#">Forgot password?</a>
+        </div>
+
+        <button class="btn" type="submit">Sign in</button>
+        <p
+  class="form-status"
+  id="form-status"
+  role="status"
+  aria-live="polite"
+></p>
+      </form>
+
+      <p class="member">New to IRON CREST? <a href="registration.html">Create an account</a>.</p>
+    </div>
+  </main>
+</div>
+<!-- IRON CREST — Core systems -->
+<script src="js/storage.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/onboarding.js"></script>
+<script src="js/app.js"></script>
+
+<!-- Login page -->
+<script src="js/login.js"></script>
+</body>
+</html>

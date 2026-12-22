@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Define your domain — IRON CREST</title>
+<meta name="description" content="Choose the areas you want to explore, strengthen and master. Your selections will help shape a journey built around you.">
+<meta name="theme-color" content="#030505">
+<link rel="icon" type="image/webp" href="assets/iron-crest-mask-mark.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/interests.css">
+</head>
+<body>
+<div class="page">
+
+  <!-- Fortress environment (decorative) -->
+  <div class="environment" aria-hidden="true">
+    <span class="haze"></span>
+    <span class="pillar pillar-l"></span>
+    <span class="pillar pillar-r"></span>
+    <img class="chamber-mask" src="assets/iron-crest-mask.webp" alt="" width="1100" height="1100">
+    <span class="floor"></span>
+  </div>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html" aria-label="IRON CREST home">
+        <img class="brand-mark" src="assets/iron-crest-mask-mark.webp" alt="" width="30" height="41">
+        <span class="brand-name">IRON CREST</span>
+      </a>
+
+      <nav class="progress" id="onboarding-progress" aria-label="Onboarding progress">
+        <ol>
+          <li class="step is-current" aria-current="step"><span class="step-num">01</span><span class="step-name">Interests</span></li>
+          <li class="step"><span class="step-num">02</span><span class="step-name">Assessment</span></li>
+          <li class="step"><span class="step-num">03</span><span class="step-name">Analysis</span></li>
+          <li class="step"><span class="step-num">04</span><span class="step-name">Your journey</span></li>
+        </ol>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap main" id="main">
+    <section class="intro-block" aria-labelledby="page-title">
+      <p class="eyebrow">Personal Development Initiative</p>
+      <h1 id="page-title" class="title">Define your domain.</h1>
+      <p class="intro">Every ambition begins with an interest. Choose the areas you want to explore, strengthen and master. Your selections will help shape a journey built around you.</p>
+    </section>
+
+    <form class="selector" id="interest-form" action="#" method="post" novalidate>
+      <fieldset class="interest-set">
+        <legend class="select-title">Select your interests</legend>
+        <div class="select-meta">
+          <p class="instruction">Choose all the areas that matter to you. You can change your selections later.</p>
+          <p class="selection-count" id="selection-count" aria-live="polite">0 domains selected</p>
+        </div>
+
+        <div class="interest-grid" id="interest-grid">
+
+          <div class="interest-card" data-interest="fitness">
+            <input class="interest-input" type="checkbox" id="fitness" name="interests" value="fitness">
+            <label class="interest-label" for="fitness">
+              <span class="card-top"><span class="card-num">01</span><span class="card-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3.5 8.5 3 3 6-7"/></svg></span></span>
+              <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="18" width="5" height="12"/><rect x="10" y="13" width="6" height="22"/><path d="M16 24h16"/><rect x="32" y="13" width="6" height="22"/><rect x="38" y="18" width="5" height="12"/></svg>
+              <span class="card-title">Fitness &amp; Athletic Performance</span>
+              <span class="card-desc">Build physical strength, athletic ability, speed, stamina, mobility and overall fitness.</span>
+            </label>
+          </div>
+
+          <div class="interest-card" data-interest="mental-discipline">
+            <input class="interest-input" type="checkbox" id="mental-discipline" name="interests" value="mental-discipline">
+            <label class="interest-label" for="mental-discipline">
+              <span class="card-top"><span class="card-num">02</span><span class="card-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3.5 8.5 3 3 6-7"/></svg></span></span>
+              <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 44 24 24 44 4 24z"/><circle cx="24" cy="24" r="8"/><circle cx="24" cy="24" r="2"/></svg>
+              <span class="card-title">Mental Discipline &amp; Focus</span>
+              <span class="card-desc">Develop concentration, consistency, self-control, resilience and mental discipline.</span>
+            </label>
+          </div>
+
+          <div class="interest-card" data-interest="education">
+            <input class="interest-input" type="checkbox" id="education" name="interests" value="education">
+            <label class="interest-label" for="education">
+              <span class="card-top"><span class="card-num">03</span><span class="card-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3.5 8.5 3 3 6-7"/></svg></span></span>
+              <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 12c-6-3-13-3-18-1v24c5-2 12-2 18 1 6-3 13-3 18-1V11c-5-2-12-2-18 1z"/><path d="M24 12v24"/></svg>
+              <span class="card-title">Education &amp; Learning</span>
+              <span class="card-desc">Expand your knowledge, strengthen academic foundations and explore new subjects.</span>
+            </label>
+          </div>
+
+          <div class="interest-card" data-interest="technology">
+            <input class="interest-input" type="checkbox" id="technology" name="interests" value="technology">
+            <label class="interest-label" for="technology">
+              <span class="card-top"><span class="card-num">04</span><span class="card-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3.5 8.5 3 3 6-7"/></svg></span></span>
+              <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="13" width="22" height="22"/><rect x="20" y="20" width="8" height="8"/><path d="M19 13V6M29 13V6M19 42v-7M29 42v-7M13 19H6M13 29H6M42 19h-7M42 29h-7"/></svg>
+              <span class="card-title">Technology &amp; Coding</span>
+              <span class="card-desc">Explore programming, artificial intelligence, engineering, software and emerging technologies.</span>
+            </label>
+          </div>
+
+          <div class="interest-card" data-interest="sports">
+            <input class="interest-input" type="checkbox" id="sports" name="interests" value="sports">
+            <label class="interest-label" for="sports">
+              <span class="card-top"><span class="card-num">05</span><span class="card-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3.5 8.5 3 3 6-7"/></svg></span></span>
+              <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="9"/><path d="M24 2v12M24 34v12M2 24h12M34 24h12"/></svg>
+              <span class="card-title">Sports &amp; Skills</span>
+              <span class="card-desc">Improve sporting ability, coordination, technique, strategy and practical skills.</span>
+            </label>
+          </div>
+
+          <div class="interest-card" data-interest="creativity">
+            <input class="interest-input" type="checkbox" id="creativity" name="interests" value="creativity">
+            <label class="interest-label" for="creativity">
+              <span class="card-top"><span class="card-num">06</span><span class="card-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3.5 8.5 3 3 6-7"/></svg></span></span>
+              <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M24 7 40 35H8z"/><path d="M24 7v28"/></svg>
+              <span class="card-title">Creativity &amp; Art</span>
+              <span class="card-desc">Develop imagination, artistic expression, design, writing, music and creative thinking.</span>
+            </label>
+          </div>
+
+          <div class="interest-card" data-interest="productivity">
+            <input class="interest-input" type="checkbox" id="productivity" name="interests" value="productivity">
+            <label class="interest-label" for="productivity">
+              <span class="card-top"><span class="card-num">07</span><span class="card-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3.5 8.5 3 3 6-7"/></svg></span></span>
+              <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="M24 12v12l8 5"/><path d="M24 6v3M24 39v3M6 24h3M39 24h3"/></svg>
+              <span class="card-title">Personal Productivity</span>
+              <span class="card-desc">Improve organisation, time management, planning, consistency and daily execution.</span>
+            </label>
+          </div>
+
+          <div class="interest-card" data-interest="communication">
+            <input class="interest-input" type="checkbox" id="communication" name="interests" value="communication">
+            <label class="interest-label" for="communication">
+              <span class="card-top"><span class="card-num">08</span><span class="card-check" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3.5 8.5 3 3 6-7"/></svg></span></span>
+              <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 9h38v24H24l-9 8v-8H5z"/><path d="M13 18h22M13 25h13"/></svg>
+              <span class="card-title">Communication &amp; Confidence</span>
+              <span class="card-desc">Strengthen communication, public speaking, leadership, social confidence and expression.</span>
+            </label>
+          </div>
+
+        </div>
+      </fieldset>
+
+      <div class="actions" id="selection-actions">
+        <p class="status" id="selection-status" aria-live="polite">Your interests are yours to define. You can update them whenever your ambitions change.</p>
+        <div class="action-buttons">
+          <!-- Placeholder destinations: wire up with JavaScript later -->
+          <a class="btn btn-secondary" id="back-btn" href="welcome.html">Back</a>
+          <a class="btn btn-primary" id="continue-btn" href="assessment.html" data-next="assessment">
+            <span>Continue</span>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg>
+          </a>
+        </div>
+      </div>
+    </form>
+  </main>
+
+  <footer class="page-foot">
+    <p>Don’t count the days, make the days count.</p>
+  </footer>
+</div>
+<script src="js/interests.js"></script>
+</body>
+</html>

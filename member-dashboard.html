@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Command Centre — IRON CREST</title>
+<meta name="description" content="Your domain. Your ascent. The IRON CREST member command centre.">
+<meta name="theme-color" content="#050807">
+<link rel="icon" type="image/webp" href="assets/iron-crest-mask-mark.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/member-dashboard.css">
+</head>
+<body class="dash-body">
+<svg class="dash-sprite" width="0" height="0" aria-hidden="true" focusable="false"><defs>
+<symbol id="d-command" viewBox="0 0 48 48"><path d="M24 4 44 24 24 44 4 24z"/><circle cx="24" cy="24" r="7"/></symbol>
+<symbol id="d-mission" viewBox="0 0 48 48"><path d="M12 6v36"/><path d="M12 8h24l-5 8 5 8H12"/></symbol>
+<symbol id="d-domains" viewBox="0 0 48 48"><rect x="6" y="6" width="16" height="16"/><rect x="26" y="6" width="16" height="16"/><rect x="16" y="26" width="16" height="16"/></symbol>
+<symbol id="d-progress" viewBox="0 0 48 48"><path d="M6 42h38M12 42V28M22 42V14M32 42V24M42 42V10"/></symbol>
+<symbol id="d-ai" viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="8"/><path d="M24 3v8M24 37v8M3 24h8M37 24h8"/></symbol>
+<symbol id="d-profile" viewBox="0 0 48 48"><circle cx="24" cy="16" r="8"/><path d="M8 42c2-10 8-14 16-14s14 4 16 14"/></symbol>
+<symbol id="d-bell" viewBox="0 0 48 48"><path d="M12 34V22a12 12 0 0 1 24 0v12l4 4H8z"/><path d="M20 43h8"/></symbol>
+<symbol id="d-chevron" viewBox="0 0 48 48"><path d="M30 12 18 24l12 12"/></symbol>
+<symbol id="d-lock" viewBox="0 0 48 48"><rect x="10" y="21" width="28" height="21"/><path d="M16 21v-6a8 8 0 0 1 16 0v6"/></symbol>
+<symbol id="d-diamond" viewBox="0 0 48 48"><path d="M24 4 44 24 24 44 4 24z"/><path d="M14 24 24 14l10 10-10 10z"/></symbol>
+</defs></svg>
+<a class="dash-skip" href="#main">Skip to content</a>
+<div class="dash-env" aria-hidden="true"><span class="dash-env-glow"></span><span class="dash-env-lines"></span></div>
+
+<!-- FIXED SIDEBAR -->
+<aside class="dash-sidebar" id="dashboard-sidebar">
+  <a class="dash-brand" href="index.html" aria-label="IRON CREST home">
+    <img class="dash-brand-mark" src="assets/iron-crest-mask-mark.webp" alt="" width="30" height="41">
+    <span class="dash-brand-name">IRON CREST</span>
+  </a>
+  <nav class="dash-nav" aria-label="Dashboard"><ul><li><a class="dash-nav-link is-active" href="#command-centre" aria-current="page"><svg class="dash-icon" aria-hidden="true"><use href="#d-command"/></svg><span class="dash-nav-text">Command Centre</span></a></li><li><a class="dash-nav-link" href="#mission-control"><svg class="dash-icon" aria-hidden="true"><use href="#d-mission"/></svg><span class="dash-nav-text">Mission Control</span></a></li><li><a class="dash-nav-link" href="#my-domains"><svg class="dash-icon" aria-hidden="true"><use href="#d-domains"/></svg><span class="dash-nav-text">My Domains</span></a></li><li><a class="dash-nav-link" href="#progress-intelligence"><svg class="dash-icon" aria-hidden="true"><use href="#d-progress"/></svg><span class="dash-nav-text">Progress Intelligence</span></a></li><li><a class="dash-nav-link" href="#crest-core"><svg class="dash-icon" aria-hidden="true"><use href="#d-ai"/></svg><span class="dash-nav-text">CREST AI</span></a></li><li><a class="dash-nav-link" href="#member-identity"><svg class="dash-icon" aria-hidden="true"><use href="#d-profile"/></svg><span class="dash-nav-text">Member Profile</span></a></li></ul></nav>
+  <div class="dash-sidebar-foot">
+    <p class="dash-core-status"><span class="dash-core-dot" aria-hidden="true"></span>CREST CORE · Awaiting activation</p>
+    <button class="dash-collapse" type="button" aria-label="Collapse sidebar (not yet active)"><svg class="dash-icon" aria-hidden="true"><use href="#d-chevron"/></svg><span>Collapse</span></button>
+  </div>
+</aside>
+
+<div class="dash-main-wrap">
+  <!-- TOP UTILITY BAR -->
+  <header class="dash-topbar">
+    <a class="dash-topbar-brand" href="index.html" aria-label="IRON CREST home"><img src="assets/iron-crest-mask-mark.webp" alt="" width="30" height="41"></a>
+    <p class="dash-section-label" id="current-section">Command Centre</p>
+    <div class="dash-utility">
+      <button class="dash-icon-btn" type="button" aria-label="Notifications"><svg class="dash-icon" aria-hidden="true"><use href="#d-bell"/></svg><span class="dash-notify" aria-hidden="true"></span></button>
+      <div class="dash-member">
+        <span class="dash-avatar" aria-hidden="true">{{initial}}</span>
+        <span class="dash-member-name dash-ph" id="member-username">{{username}}</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="dash-main" id="main">
+
+    <!-- 01 COMMAND CENTRE WELCOME -->
+    <section class="dash-welcome" id="command-centre" aria-labelledby="welcome-title">
+      <div class="dash-welcome-art" aria-hidden="true">
+        <span class="dash-arch dash-arch-l"></span><span class="dash-arch dash-arch-r"></span>
+        <span class="dash-shaft"></span>
+        <img class="dash-welcome-mask" src="assets/iron-crest-mask.webp" alt="" width="1100" height="1100">
+        <span class="dash-floor"></span>
+      </div>
+      <div class="dash-welcome-copy">
+        <p class="dash-eyebrow">Welcome, <span class="dash-ph">{{username}}</span></p>
+        <h1 class="dash-title" id="welcome-title">Your domain.<br>Your ascent.</h1>
+        <p class="dash-atmos">This is your personal development domain.</p>
+        <p class="dash-lead">Every ambition has a place here. Every decision shapes what comes next. Welcome to your command centre.</p>
+      </div>
+    </section>
+
+    <!-- 02 MEMBER IDENTITY -->
+    <section class="dash-section" id="member-identity" aria-labelledby="identity-title">
+      <header class="dash-head"><p class="dash-sec-id">02 / Member identity</p><h2 class="dash-sec-title" id="identity-title">Your standing</h2></header>
+      <div class="dash-identity" id="profile-summary">
+        <article class="dash-panel dash-id-panel">
+          <span class="dash-label">Current rank</span>
+          <p class="dash-big dash-ph" id="member-rank">{{rank}}</p>
+          <span class="dash-label dash-label-gap">Development level</span>
+          <p class="dash-big dash-big-sm dash-ph" id="member-level">{{development_level}}</p>
+        </article>
+        <article class="dash-panel dash-id-panel">
+          <span class="dash-label">Selected domains</span>
+          <p class="dash-big dash-ph" id="member-domain-count">{{domain_count}}</p>
+          <p class="dash-note">The areas you have chosen to develop.</p>
+          <a class="dash-link" href="interests.html">Edit interests</a>
+        </article>
+        <article class="dash-panel dash-id-panel">
+          <span class="dash-label">Member identity</span>
+          <dl class="dash-dl">
+            <div><dt>Username</dt><dd class="dash-ph">{{username}}</dd></div>
+            <div><dt>Member since</dt><dd class="dash-ph">{{member_since}}</dd></div>
+            <div><dt>Journey stage</dt><dd class="dash-ph">{{journey_stage}}</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03 TODAY'S MISSIONS -->
+    <section class="dash-section" id="mission-control" aria-labelledby="missions-title">
+      <header class="dash-head dash-head-row">
+        <div><p class="dash-sec-id">03 / Mission control</p><h2 class="dash-sec-title" id="missions-title">Today’s missions</h2></div>
+        <p class="dash-status"><span class="dash-status-dot" aria-hidden="true"></span>Mission status: <b class="dash-ph" id="mission-status">{{mission_status}}</b></p>
+      </header>
+      <div class="dash-missions" id="mission-list">
+        <article class="dash-panel dash-empty-state">
+          <span class="dash-corner dash-corner-tl" aria-hidden="true"></span><span class="dash-corner dash-corner-br" aria-hidden="true"></span>
+          <svg class="dash-icon dash-icon-xl" aria-hidden="true"><use href="#d-mission"/></svg>
+          <h3 class="dash-empty-title">Your mission system is preparing.</h3>
+          <p>Your development profile has been established. Mission generation will become available when CREST CORE is activated.</p>
+        </article>
+        <article class="dash-panel dash-mission-slot" id="mission-card-slot" aria-label="Reserved mission card layout">
+          <p class="dash-label">Reserved mission slot</p>
+          <h3 class="dash-slot-title dash-ph">{{mission_title}}</h3>
+          <dl class="dash-slot-dl">
+            <div><dt>Domain</dt><dd class="dash-ph">{{mission_domain}}</dd></div>
+            <div><dt>Difficulty</dt><dd class="dash-ph">{{mission_difficulty}}</dd></div>
+            <div><dt>Estimated duration</dt><dd class="dash-ph">{{mission_duration}}</dd></div>
+            <div><dt>Completion</dt><dd class="dash-ph">{{mission_completion}}</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04 MY DOMAINS -->
+    <section class="dash-section" id="my-domains" aria-labelledby="domains-title">
+      <header class="dash-head"><p class="dash-sec-id">04 / My domains</p><h2 class="dash-sec-title" id="domains-title">The areas you are building</h2></header>
+      <div class="dash-domains" id="domain-list" data-source="selected-interests">
+      <article class="dash-domain" data-domain="{{domain_id_1}}">
+        <header class="dash-domain-top"><svg class="dash-icon dash-icon-lg" aria-hidden="true"><use href="#d-diamond"/></svg><span class="dash-chip"><span class="dash-ph">{{priority}}</span></span></header>
+        <h3 class="dash-domain-name dash-ph">{{domain_name}}</h3>
+        <p class="dash-meta"><span>Experience level</span><b class="dash-ph">{{experience_level}}</b></p>
+        <div class="dash-domain-progress"><span class="dash-label">Domain progress</span><div class="dash-track" aria-hidden="true"></div><p class="dash-empty-note">Domain-specific progress will appear here.</p></div>
+      </article>
+      <article class="dash-domain" data-domain="{{domain_id_2}}">
+        <header class="dash-domain-top"><svg class="dash-icon dash-icon-lg" aria-hidden="true"><use href="#d-diamond"/></svg><span class="dash-chip"><span class="dash-ph">{{priority}}</span></span></header>
+        <h3 class="dash-domain-name dash-ph">{{domain_name}}</h3>
+        <p class="dash-meta"><span>Experience level</span><b class="dash-ph">{{experience_level}}</b></p>
+        <div class="dash-domain-progress"><span class="dash-label">Domain progress</span><div class="dash-track" aria-hidden="true"></div><p class="dash-empty-note">Domain-specific progress will appear here.</p></div>
+      </article>
+      <article class="dash-domain" data-domain="{{domain_id_3}}">
+        <header class="dash-domain-top"><svg class="dash-icon dash-icon-lg" aria-hidden="true"><use href="#d-diamond"/></svg><span class="dash-chip"><span class="dash-ph">{{priority}}</span></span></header>
+        <h3 class="dash-domain-name dash-ph">{{domain_name}}</h3>
+        <p class="dash-meta"><span>Experience level</span><b class="dash-ph">{{experience_level}}</b></p>
+        <div class="dash-domain-progress"><span class="dash-label">Domain progress</span><div class="dash-track" aria-hidden="true"></div><p class="dash-empty-note">Domain-specific progress will appear here.</p></div>
+      </article>
+      </div>
+    </section>
+
+    <!-- 05 PROGRESS INTELLIGENCE -->
+    <section class="dash-section" id="progress-intelligence" aria-labelledby="progress-title">
+      <header class="dash-head"><p class="dash-sec-id">05 / Progress intelligence</p><h2 class="dash-sec-title" id="progress-title">Your development record</h2></header>
+      <div class="dash-progress-grid">
+      <article class="dash-panel dash-prog dash-prog-history dash-prog-wide" id="progress-history">
+        <header class="dash-prog-head"><svg class="dash-icon" aria-hidden="true"><use href="#d-progress"/></svg><h3>Development history</h3></header>
+        <p class="dash-prog-desc">Your journey over time will be recorded here.</p>
+        <div class="dash-chart-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <p class="dash-empty"><span class="dash-empty-mark" aria-hidden="true"></span>No development history yet.</p>
+      </article>
+      <article class="dash-panel dash-prog dash-prog-completion" id="progress-completion">
+        <header class="dash-prog-head"><svg class="dash-icon" aria-hidden="true"><use href="#d-mission"/></svg><h3>Mission completion</h3></header>
+        <p class="dash-prog-desc">Completed missions will be summarised here.</p>
+        <div class="dash-chart-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <p class="dash-empty"><span class="dash-empty-mark" aria-hidden="true"></span>No missions completed yet.</p>
+      </article>
+      <article class="dash-panel dash-prog dash-prog-consistency" id="progress-consistency">
+        <header class="dash-prog-head"><svg class="dash-icon" aria-hidden="true"><use href="#d-command"/></svg><h3>Consistency</h3></header>
+        <p class="dash-prog-desc">Your rhythm of activity will appear here.</p>
+        <div class="dash-chart-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <p class="dash-empty"><span class="dash-empty-mark" aria-hidden="true"></span>No consistency data yet.</p>
+      </article>
+      <article class="dash-panel dash-prog dash-prog-achievements" id="progress-achievements">
+        <header class="dash-prog-head"><svg class="dash-icon" aria-hidden="true"><use href="#d-diamond"/></svg><h3>Achievements</h3></header>
+        <p class="dash-prog-desc">Milestones you earn will be displayed here.</p>
+        <div class="dash-chart-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <p class="dash-empty"><span class="dash-empty-mark" aria-hidden="true"></span>No achievements earned yet.</p>
+      </article>
+      <article class="dash-panel dash-prog dash-prog-domains dash-prog-wide" id="progress-domains">
+        <header class="dash-prog-head"><svg class="dash-icon" aria-hidden="true"><use href="#d-domains"/></svg><h3>Domain-specific development</h3></header>
+        <p class="dash-prog-desc">Progress within each of your domains will appear here.</p>
+        <div class="dash-chart-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <p class="dash-empty"><span class="dash-empty-mark" aria-hidden="true"></span>No domain progress yet.</p>
+      </article>
+      </div>
+    </section>
+
+    <!-- 06 WEEKLY OVERVIEW -->
+    <section class="dash-section" id="weekly-overview" aria-labelledby="week-title">
+      <header class="dash-head"><p class="dash-sec-id">06 / Weekly overview</p><h2 class="dash-sec-title" id="week-title">Your development week</h2></header>
+      <ol class="dash-week" id="weekly-schedule"><li class="dash-day" data-day="monday"><span class="dash-day-abbr" aria-hidden="true">MON</span><span class="dash-day-name">Monday</span><span class="dash-day-state dash-ph">{{monday_status}}</span></li><li class="dash-day" data-day="tuesday"><span class="dash-day-abbr" aria-hidden="true">TUE</span><span class="dash-day-name">Tuesday</span><span class="dash-day-state dash-ph">{{tuesday_status}}</span></li><li class="dash-day" data-day="wednesday"><span class="dash-day-abbr" aria-hidden="true">WED</span><span class="dash-day-name">Wednesday</span><span class="dash-day-state dash-ph">{{wednesday_status}}</span></li><li class="dash-day" data-day="thursday"><span class="dash-day-abbr" aria-hidden="true">THU</span><span class="dash-day-name">Thursday</span><span class="dash-day-state dash-ph">{{thursday_status}}</span></li><li class="dash-day" data-day="friday"><span class="dash-day-abbr" aria-hidden="true">FRI</span><span class="dash-day-name">Friday</span><span class="dash-day-state dash-ph">{{friday_status}}</span></li><li class="dash-day" data-day="saturday"><span class="dash-day-abbr" aria-hidden="true">SAT</span><span class="dash-day-name">Saturday</span><span class="dash-day-state dash-ph">{{saturday_status}}</span></li><li class="dash-day" data-day="sunday"><span class="dash-day-abbr" aria-hidden="true">SUN</span><span class="dash-day-name">Sunday</span><span class="dash-day-state dash-ph">{{sunday_status}}</span></li></ol>
+      <p class="dash-note dash-note-wide">Your schedule is a guide, not a restriction. Selected days will appear here once your availability is connected.</p>
+    </section>
+
+    <!-- 07 CREST CORE -->
+    <section class="dash-section" id="crest-core" aria-labelledby="core-title">
+      <div class="dash-core">
+        <span class="dash-corner dash-corner-tl" aria-hidden="true"></span><span class="dash-corner dash-corner-br" aria-hidden="true"></span>
+        <div class="dash-core-visual" aria-hidden="true"><span class="dash-ring dash-ring-1"></span><span class="dash-ring dash-ring-2"></span><span class="dash-ring dash-ring-3"></span><span class="dash-core-gem"></span></div>
+        <div class="dash-core-copy">
+          <p class="dash-sec-id">07 / CREST CORE</p>
+          <h2 class="dash-core-title" id="core-title">CREST CORE — the intelligence behind your ascent.</h2>
+          <p class="dash-lead">CREST CORE is the future intelligence architecture of IRON CREST. It is awaiting activation, and no intelligence features are available yet.</p>
+          <ul class="dash-core-slots">
+            <li><span class="dash-label">Intelligence system status</span><b>Awaiting activation</b></li>
+            <li><span class="dash-label">AI assistant access</span><b>Not yet available</b></li>
+            <li><span class="dash-label">System updates</span><b>No updates yet</b></li>
+            <li><span class="dash-label">Adaptive mission information</span><b>Available after activation</b></li>
+          </ul>
+          <button class="dash-btn" id="crest-ai-open" type="button" aria-disabled="true" disabled><svg class="dash-icon dash-icon-sm" aria-hidden="true"><use href="#d-lock"/></svg><span>Open CREST AI · Locked</span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="dash-foot">
+    <p class="dash-foot-name">IRON CREST</p>
+    <p class="dash-foot-tag">Don’t count the days, make the days count.</p>
+  </footer>
+</div>
+</body>
+</html>

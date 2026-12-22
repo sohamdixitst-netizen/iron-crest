@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome — IRON CREST</title>
+<meta name="description" content="A new era begins when you decide to build your own path.">
+<meta name="theme-color" content="#030505">
+<link rel="icon" type="image/webp" href="assets/iron-crest-mask-mark.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/iron-crest-mask.webp" type="image/webp">
+<link rel="stylesheet" href="css/welcome.css">
+</head>
+<body>
+<div class="stage">
+  <div class="atmosphere" aria-hidden="true">
+    <span class="beam"></span>
+    <span class="pillar pillar-l"></span>
+    <span class="pillar pillar-r"></span>
+    <span class="floor"></span>
+  </div>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="IRON CREST home">
+      <img class="brand-mark" src="assets/iron-crest-mask-mark.webp" alt="" width="30" height="41">
+      <span class="brand-name">IRON CREST</span>
+    </a>
+  </header>
+
+  <main class="main" id="main">
+    <div class="emblem">
+      <span class="halo" aria-hidden="true"></span>
+      <span class="ring ring-a" aria-hidden="true"></span>
+      <span class="ring ring-b" aria-hidden="true"></span>
+      <img class="emblem-img" src="assets/iron-crest-mask.webp" alt="The IRON CREST emblem: a symmetrical angular silver mask edged with emerald light" width="1100" height="1100" fetchpriority="high">
+    </div>
+
+    <div class="message">
+      <h1 class="headline">BEGINNING OF A NEW ERA -</h1>
+      <p class="intro">You aren't here to pursue someone else's trail. You're here to assemble one yourself. Discover your passion. Define your aspirations. Thrive at your own pace.</p>
+
+      <!-- Placeholder link: point this to the Interest Selection page later -->
+      <a class="cta" href="interests.html" aria-label="Begin your journey">
+        <span class="cta-text">Start Assembling</span>
+        <svg class="cta-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h14M11 4l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="tagline">Don’t count the days, make the days count.</p>
+  </footer>
+</div>
+<!-- IRON CREST — Core systems -->
+<script src="js/storage.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/onboarding.js"></script>
+<script src="js/app.js"></script>
+
+<!-- Welcome page -->
+<script src="js/welcome.js"></script>
+</body>
+</html>
