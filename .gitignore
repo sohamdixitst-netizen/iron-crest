@@ -1,6 +1,3 @@
-# Private configuration
-js/supabase-config.js
-
 # Local environment files
 .env
 .env.*
